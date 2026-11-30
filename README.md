@@ -1,2 +1,7 @@
-# spark-mockup-ajs-lawn
-Public sample homepage mockup for AJs Lawn and Landscaping (Windsor Heights, WV). Demo photos are not the business's own jobs.
+# AJs Lawn and Landscaping — sample homepage
+
+Public **sample** homepage mockup for AJs Lawn and Landscaping in Windsor Heights, WV. This is a design preview, not the live business site.
+
+The photos are free-license demo images from Pexels and Wikimedia Commons. They are **not** this business's project photos. See `photos/CREDITS.txt`.
+
+If the `photos/` JPEGs are missing, run `./fetch-photos.sh`.
